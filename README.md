@@ -14,3 +14,4 @@ C++17 · STL (`<vector>`, `<memory>`, `<string>`, `<list>`, `<unordered_map>`) �
 | `oop_polymorphism.cpp` | Абстрактный базовый класс, виртуальные функции, динамический полиморфизм |
 | `algorithms_optimized.cpp` | LeetCode-style задачи: O(N) время / O(1) память, two pointers, in-place |
 | `template_stack.cpp` | Шаблонный Stack + исключения (`std::overflow_error` / `underflow_error`) |
+| `factory_pattern.cpp` | Паттерн Factory Method + Dependency Injection, RAII, Null Object, `std::unique_ptr` |
